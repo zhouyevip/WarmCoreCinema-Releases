@@ -7,8 +7,10 @@
     "89900f6f919dc93913462a9a6ce0f4a2153e45c44e195a31b890b0a653bfd978": "https://github.com/zhouyevip/WarmCoreCinema-Releases/releases/download/v0.1.53/WarmCoreCinemaPhone.apk"
   },
   "tv_url": "https://github.com/zhouyevip/WarmCoreCinema-Releases/releases/download/v0.1.37/WarmCoreCinemaTV.apk",
-  "car_url": "https://github.com/zhouyevip/WarmCoreCinema-Releases/releases/download/v0.1.4/WarmCoreCinemaCar-debug.apk",
+  "car_url": "https://github.com/zhouyevip/WarmCoreCinema-Releases/releases/download/v0.1.54/WarmCoreCinemaCar.apk",
   "notes": "好友牌桌新增斗地主、掼蛋和电脑补位，支持单排叠牌、滑动多选与横竖屏切换。新增「提示」和出牌即时校验，牌型、张数或点数不合规则时显示原因。好友发来的缓存可在聊天中直接导入播放。",
   "force_update": false,
-  "car_version": "1.0.36"
+  "car_version": "1.0.37",
+  "car_notes": "设置页新增「检查更新」，修复应用内安装权限和更新提示，下载后校验车机包。首页推荐先于慢分类显示，更新内置片源配置。",
+  "car_sha256": "d5ef6aedf140c51fe2f835a880231197da209385cd3cbf1b1fcf17dc7d1ce609"
 }
